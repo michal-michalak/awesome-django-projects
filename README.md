@@ -64,6 +64,7 @@
 56. https://github.com/suitenumerique/drive
 57. https://github.com/suitenumerique/docs
 58. https://github.com/Dispatcharr/Dispatcharr
+59. https://github.com/NikKurkov/sitewatcher
 
 ## Platforms for further development
 
